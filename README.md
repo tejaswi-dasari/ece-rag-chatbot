@@ -138,8 +138,8 @@ Visit `http://localhost:8501` 🎉
 
 # Author
 
-Tejaswi Dasari
-ECE (B.Tech) + Computer Science (MS) 
-Targeting ML Engineer / AI Engineer roles in USA
+"Tejaswi Dasari
+MS Computer Science"
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-tejaswi--dasari-black?logo=github)](https://github.com/tejaswi-dasari)
